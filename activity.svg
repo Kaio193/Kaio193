@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="270" viewBox="0 0 980 270" role="img" aria-label="ACTIVITY.LOG">
+<title>ACTIVITY.LOG</title>
+<defs>
+  <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#00e5ff"/><stop offset="1" stop-color="#19d3a2"/></linearGradient>
+  <linearGradient id="scan" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#00e5ff" stop-opacity="0"/><stop offset=".5" stop-color="#00e5ff" stop-opacity=".07"/><stop offset="1" stop-color="#00e5ff" stop-opacity="0"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#12304a" stroke-width=".5" opacity=".55"/></pattern>
+</defs>
+<style>
+  .t{font:600 13px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#00e5ff;letter-spacing:2px}
+  .s{font:400 11px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#5f7f9e}
+  .l{font:400 12px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#5f7f9e}
+  .v{font:700 20px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#d6ecff}
+  .big{font:700 34px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:url(#g)}
+  .in{opacity:0;animation:in .6s ease forwards}
+  @keyframes in{to{opacity:1}}
+  .blink{animation:b 1s steps(1) infinite} @keyframes b{50%{opacity:0}}
+  .sweep{animation:sw 4s linear infinite} @keyframes sw{from{transform:translateY(-270px)}to{transform:translateY(270px)}}
+  @media (prefers-reduced-motion: reduce){.in{animation:none;opacity:1}.blink,.sweep{animation:none}}
+</style>
+<rect x=".5" y=".5" width="979" height="269" rx="10" fill="#05080f" stroke="#12304a"/>
+<rect x="1" y="1" width="978" height="268" rx="10" fill="url(#grid)"/>
+<path d="M8 22 V8 H22" stroke="#00e5ff" stroke-width="2" fill="none"/><path d="M958 8 H972 V22" stroke="#00e5ff" stroke-width="2" fill="none"/><path d="M8 248 V262 H22" stroke="#00e5ff" stroke-width="2" fill="none"/><path d="M958 262 H972 V248" stroke="#00e5ff" stroke-width="2" fill="none"/>
+<text x="26" y="34" class="t">ACTIVITY.LOG<tspan class="blink" fill="#19d3a2"> _</tspan></text>
+<text x="954" y="34" class="s" text-anchor="end">últimos 31 dias · 54 contribuições</text>
+<line x1="26" y1="46" x2="954" y2="46" stroke="#12304a"/>
+<defs><linearGradient id="area" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#00e5ff" stop-opacity=".35"/><stop offset="1" stop-color="#00e5ff" stop-opacity="0"/></linearGradient>
+<filter id="glow"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<line x1="60" y1="215.0" x2="946" y2="215.0" stroke="#12304a" stroke-dasharray="2 4"/><text x="50" y="219.0" class="s" text-anchor="end">0</text><line x1="60" y1="178.8" x2="946" y2="178.8" stroke="#12304a" stroke-dasharray="2 4"/><text x="50" y="182.8" class="s" text-anchor="end">3</text><line x1="60" y1="142.5" x2="946" y2="142.5" stroke="#12304a" stroke-dasharray="2 4"/><text x="50" y="146.5" class="s" text-anchor="end">6</text><line x1="60" y1="106.2" x2="946" y2="106.2" stroke="#12304a" stroke-dasharray="2 4"/><text x="50" y="110.2" class="s" text-anchor="end">10</text><line x1="60" y1="70.0" x2="946" y2="70.0" stroke="#12304a" stroke-dasharray="2 4"/><text x="50" y="74.0" class="s" text-anchor="end">13</text><text x="60.0" y="235" class="s" text-anchor="middle">11/11</text><text x="207.7" y="235" class="s" text-anchor="middle">16/11</text><text x="355.3" y="235" class="s" text-anchor="middle">21/11</text><text x="503.0" y="235" class="s" text-anchor="middle">26/11</text><text x="650.7" y="235" class="s" text-anchor="middle">01/12</text><text x="798.3" y="235" class="s" text-anchor="middle">06/12</text><text x="946.0" y="235" class="s" text-anchor="middle">11/12</text>
+<path d="M60,215 L60.0,215.0 L89.5,192.7 L119.1,215.0 L148.6,203.8 L178.1,192.7 L207.7,181.5 L237.2,125.8 L266.7,203.8 L296.3,192.7 L325.8,148.1 L355.3,215.0 L384.9,181.5 L414.4,203.8 L443.9,203.8 L473.5,70.0 L503.0,215.0 L532.5,215.0 L562.1,203.8 L591.6,215.0 L621.1,215.0 L650.7,215.0 L680.2,203.8 L709.7,215.0 L739.3,215.0 L768.8,215.0 L798.3,215.0 L827.9,192.7 L857.4,215.0 L886.9,215.0 L916.5,215.0 L946.0,136.9 L946,215 Z" fill="url(#area)" class="in" style="animation-delay:1s"/>
+<polyline points="60.0,215.0 89.5,192.7 119.1,215.0 148.6,203.8 178.1,192.7 207.7,181.5 237.2,125.8 266.7,203.8 296.3,192.7 325.8,148.1 355.3,215.0 384.9,181.5 414.4,203.8 443.9,203.8 473.5,70.0 503.0,215.0 532.5,215.0 562.1,203.8 591.6,215.0 621.1,215.0 650.7,215.0 680.2,203.8 709.7,215.0 739.3,215.0 768.8,215.0 798.3,215.0 827.9,192.7 857.4,215.0 886.9,215.0 916.5,215.0 946.0,136.9" fill="none" stroke="#00e5ff" stroke-width="2.5" stroke-linejoin="round" filter="url(#glow)"
+  stroke-dasharray="1390" stroke-dashoffset="1390">
+  <animate attributeName="stroke-dashoffset" from="1390" to="0" dur="1.8s" fill="freeze"/></polyline>
+<circle cx="89.5" cy="192.7" r="3" fill="#05080f" stroke="#00e5ff" stroke-width="2" class="in" style="animation-delay:1.22s"/><circle cx="148.6" cy="203.8" r="3" fill="#05080f" stroke="#00e5ff" stroke-width="2" class="in" style="animation-delay:1.26s"/><circle cx="178.1" cy="192.7" r="3" fill="#05080f" stroke="#00e5ff" stroke-width="2" class="in" style="animation-delay:1.28s"/><circle cx="207.7" cy="181.5" r="3" fill="#05080f" stroke="#00e5ff" stroke-width="2" class="in" style="animation-delay:1.30s"/><circle cx="237.2" cy="125.8" r="3" fill="#05080f" stroke="#00e5ff" stroke-width="2" class="in" style="animation-delay:1.32s"/><circle cx="266.7" cy="203.8" r="3" fill="#05080f" stroke="#00e5ff" stroke-width="2" class="in" style="animation-delay:1.34s"/><circle cx="296.3" cy="192.7" r="3" fill="#05080f" stroke="#00e5ff" stroke-width="2" class="in" style="animation-delay:1.36s"/><circle cx="325.8" cy="148.1" r="3" fill="#05080f" stroke="#00e5ff" stroke-width="2" class="in" style="animation-delay:1.38s"/><circle cx="384.9" cy="181.5" r="3" fill="#05080f" stroke="#00e5ff" stroke-width="2" class="in" style="animation-delay:1.42s"/><circle cx="414.4" cy="203.8" r="3" fill="#05080f" stroke="#00e5ff" stroke-width="2" class="in" style="animation-delay:1.44s"/><circle cx="443.9" cy="203.8" r="3" fill="#05080f" stroke="#00e5ff" stroke-width="2" class="in" style="animation-delay:1.46s"/><circle cx="473.5" cy="70.0" r="3" fill="#05080f" stroke="#00e5ff" stroke-width="2" class="in" style="animation-delay:1.48s"/><circle cx="562.1" cy="203.8" r="3" fill="#05080f" stroke="#00e5ff" stroke-width="2" class="in" style="animation-delay:1.54s"/><circle cx="680.2" cy="203.8" r="3" fill="#05080f" stroke="#00e5ff" stroke-width="2" class="in" style="animation-delay:1.62s"/><circle cx="827.9" cy="192.7" r="3" fill="#05080f" stroke="#00e5ff" stroke-width="2" class="in" style="animation-delay:1.72s"/><circle cx="946.0" cy="136.9" r="3" fill="#05080f" stroke="#00e5ff" stroke-width="2" class="in" style="animation-delay:1.80s"/>
+<rect class="sweep" x="0" y="0" width="980" height="135" fill="url(#scan)" pointer-events="none"/>
+</svg>
