@@ -6,7 +6,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:050505,50:0e7490,100:19d3a2&text=KAIO%20DANTAS&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2500&pause=800&color=22D3EE&center=true&vCenter=true&width=900&lines=INICIANDO+SISTEMA...;T%C3%89CNICO+EM+INFORM%C3%81TICA+%E2%80%94+IFPB;DESENVOLVEDOR+ANDROID+(JAVA)+E+WEB;SITES+E+AUTOMA%C3%87%C3%95ES+COM+IA;TRANSFORMANDO+IDEIAS+EM+PROJETOS+NO+AR" alt="Técnico em Informática no IFPB · Desenvolvedor Android (Java) e Web · Sites e automações com IA"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2500&pause=800&color=22D3EE&center=true&vCenter=true&width=900&lines=INICIANDO+SISTEMA...;T%C3%89CNICO+EM+INFORM%C3%81TICA+%E2%80%94+IFPB;DESENVOLVEDOR+ANDROID+(JAVA)+E+WEB;SITES+E+APPS+PARA+EMPRESAS;TRANSFORMANDO+IDEIAS+EM+PROJETOS+NO+AR" alt="Técnico em Informática pelo IFPB · Desenvolvedor Android (Java) e Web · Sites e apps para empresas"/>
 
 </div>
 
@@ -26,7 +26,7 @@ Inicializando sistema...
 ✔ Desenvolvedor detectado
 ✔ Android nativo carregado
 ✔ 5 sites de clientes no ar
-✔ Automação com IA ativada
+✔ App Android com modelo 3D
 ✔ Aprendizado contínuo
 
 STATUS: ONLINE 🚀
@@ -41,14 +41,14 @@ public class Kaio {
 
     String nome        = "Kaio Dantas de Medeiros";
     String funcao      = "Desenvolvedor Android (Java) e Web";
-    String localizacao = "Santa Luzia, Paraíba, Brasil 🇧🇷";
+    String localizacao = "Brasil 🇧🇷";
 
-    String formacao    = "Técnico em Informática Integrado ao Ensino Médio — IFPB (2024–2026)";
+    String formacao    = "Técnico em Informática Integrado ao Ensino Médio — IFPB (2024–2026, concluído)";
 
     String[] foco = {
         "Android nativo em Java",
-        "Sites para negócios locais",
-        "Automação com n8n",
+        "Sites para empresas",
+        "SEO e medição de acessos",
         "IA aplicada (Claude Code)"
     };
 
@@ -68,11 +68,11 @@ public class Kaio {
 
 ## 🧭 Minha trajetória
 
-Faço sites desde o primeiro ano do curso técnico, em 2024, no **IFPB campus Santa Luzia**.
+Faço sites desde o primeiro ano do curso técnico, em 2024, no **IFPB**, e concluí o técnico em 2026.
 
 No TCC desenvolvi em dupla o **Serpenteando**, um app Android nativo em Java pra ensinar sobre serpentes brasileiras e prevenir acidentes, com modelo 3D interativo, quiz, missões e três idiomas.
 
-Em **novembro de 2026** comecei a atender negócios aqui da região: barbearia, açaiteria, clínica odontológica, centros de treinamento de lutas. Cada site sai com SEO local e métricas no Microsoft Clarity.
+Em **novembro de 2026** comecei a atender negócios reais: barbearia, açaiteria, clínica odontológica, centros de treinamento de lutas. Cada site sai com SEO local e métricas no Microsoft Clarity.
 
 Fora do código, estudo **psicologia**, e isso me ajuda na comunicação, na oratória e no atendimento ao cliente.
 
@@ -116,6 +116,7 @@ Gosto de participar do processo inteiro, da conversa com o cliente até o deploy
 
 | 🚀 Projeto | 💡 Sobre |
 |---|---|
+| 🌐 [**kaiorusso.ia**](https://kaiorusso-ia.vercel.app) | Meu site: trabalhos reais para abrir e testar, e um mascote em pixel art. HTML, CSS e JavaScript |
 | 🐍 [**Serpenteando**](https://github.com/Kaio193/Serpenteando) | TCC. App Android nativo em Java: 10 espécies, quiz de 30 questões, missões, modelo 3D (Google Filament), MVP + SQLite, offline e em 3 idiomas |
 | 💈 [**LL Barbearia**](https://llbarbearia-sl.vercel.app) | Site para cliente: catálogo de cortes, pedido de valor pelo WhatsApp, modelo 3D feito no Blender |
 | 🍇 [**LL Açaí**](https://llacai-sl.vercel.app) | Site para cliente: cardápio clicável e pedido pelo Instagram; sistema de pedido online em desenvolvimento |
@@ -137,8 +138,6 @@ Gosto de participar do processo inteiro, da conversa com o cliente até o deploy
 [█████████░] HTML, CSS e JavaScript
 
 [████████░░] SEO e performance de sites
-
-[███████░░░] Automação com n8n
 
 [███████░░░] IA aplicada a negócios
 
@@ -172,15 +171,13 @@ Aprender → Construir → Publicar
 │         MEUS OBJETIVOS          │
 ╰─────────────────────────────────╯
 
-[█████████░] Concluir o técnico no IFPB (2026)
+[██████████] Concluir o técnico no IFPB (2026)
 
 [████████░░] Publicar o Serpenteando
 
-[████████░░] Mais sites para negócios locais
+[████████░░] Mais sites para empresas
 
-[███████░░░] Automações com IA para clientes
-
-[██████░░░░] Primeiro estágio em desenvolvimento
+[██████░░░░] Primeira vaga em desenvolvimento
 
 PRÓXIMO NÍVEL:
 DESENVOLVEDOR JÚNIOR 🚀
